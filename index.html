@@ -1013,6 +1013,12 @@ img { display: block; }
 }
 .ax-sales .ax-split b { font-size: 10.685px; line-height: 14.96px; }
 
+/* 窄屏沿用原画板，放大部分只占用轮播周围的留白。 */
+@media (max-width: 520px) {
+  .hero .ax-scenarios, .hero .ax-features { transform: scale(1.1); }
+  .hero.is-waiting { overflow: clip; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .ax-carousel *, .ax-carousel *::before, .ax-carousel *::after { transition: none !important; }
 }
